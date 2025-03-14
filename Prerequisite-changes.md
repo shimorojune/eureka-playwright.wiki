@@ -12,5 +12,6 @@ Instead of changing each `package.json` file, we can piggyback on the `--ensure-
 
 # When upgrading playwright package version:
 When we update the underlying playwright package version, we need to also update the new version data in these places manually:
-1. `~\eureka-playwright\utils\workspace.js` - Set version in the playwright and playwright core URL which we use when downloading them as dependencies or dev-dependencies. 
-2. `~\eureka-playwright\release.config.js` - Set the `tagFormat` value to represent the new version data.
+1. `~\eureka-playwright\utils\workspace.js`: Set version in the playwright and playwright core URL which we use when downloading them as dependencies or dev-dependencies. 
+2. `~\eureka-playwright\release.config.js`: Set the `tagFormat` value to represent the new version data.
+3. `~\eureka-playwright\utils\update-package-version.js`: Set the `tagFormat` value to represent the new version data.
